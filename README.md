@@ -1,12 +1,8 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Remindly Backend
 
-# Run and deploy your AI Studio app
+The backend for Remindly, an Android app on Google Play that turns shared content into reminders. It runs as a TypeScript Cloudflare Worker and handles AI extraction with the Gemini API, Firebase authentication, per-tier usage quotas in Firestore, and Google Play subscription billing, with server-side purchase verification and real-time renewal and cancellation webhooks.
 
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/e395d4bd-79d3-4835-8c40-eb034a3693ec
+**Stack:** TypeScript · Cloudflare Workers · Firebase Auth · Firestore · Gemini API · Google Play Developer API
 
 ## Run Locally
 
